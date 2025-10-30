@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OpenEar - Your Safe Space to Talk</title>
   <link rel="icon" href="A_logo_for_OpenEar.png" type="image/png">
   <style>
@@ -14,80 +14,207 @@
 
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(180deg, #eaf6ff, #ffffff);
-      color: #333;
-      text-align: center;
       line-height: 1.6;
+      color: #333;
+      scroll-behavior: smooth;
     }
 
-    nav {
-      background: rgba(30, 80, 120, 0.95);
-      color: #fff;
-      padding: 15px 0;
-      position: sticky;
+    /* Navigation */
+    .navbar {
+      background: rgba(30, 58, 95, 0.95);
+      padding: 15px 20px;
+      position: fixed;
+      width: 100%;
       top: 0;
       z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     }
 
-    nav ul {
-      list-style: none;
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
       display: flex;
-      justify-content: center;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      font-size: 1.5em;
+      font-weight: 700;
+    }
+
+    .logo img {
+      height: 40px;
+    }
+
+    .nav-links {
+      display: flex;
       gap: 25px;
     }
 
-    nav a {
+    .nav-links a {
       color: white;
       text-decoration: none;
       font-weight: 500;
       transition: color 0.3s ease;
     }
 
-    nav a:hover {
-      color: #a8e6ff;
+    .nav-links a:hover {
+      color: #3ecfb0;
     }
 
-    header {
-      padding: 60px 20px;
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5em;
+      cursor: pointer;
     }
 
-    header img {
-      width: 130px;
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #2d5a7b 50%, #3ecfb0 100%);
+      color: white;
+      padding: 120px 20px 80px;
+      text-align: center;
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
     }
 
-    header h1 {
-      margin-top: 15px;
-      font-size: 1.8rem;
-      color: #1b3b5f;
+    .logo-container img {
+      max-width: 180px;
+      margin-bottom: 25px;
+      filter: drop-shadow(0 10px 30px rgba(0,0,0,0.3));
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 15px;
+    }
+
+    .tagline {
+      font-size: 1.4em;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     .btn {
-      display: inline-block;
-      margin: 10px;
-      padding: 10px 18px;
-      border-radius: 6px;
+      padding: 15px 35px;
+      border-radius: 40px;
       text-decoration: none;
-      color: white;
-      background: #25D366;
-      transition: 0.3s;
       font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
     }
 
-    .btn:hover {
+    .btn-primary {
+      background: #25D366;
+      color: white;
+    }
+
+    .btn-primary:hover {
       background: #128C7E;
+      transform: translateY(-2px);
     }
 
-    section {
-      padding: 40px 20px;
-      max-width: 800px;
+    .btn-secondary {
+      background: white;
+      color: #1e3a5f;
+    }
+
+    .btn-secondary:hover {
+      background: #f0f0f0;
+      transform: translateY(-2px);
+    }
+
+    /* Section Styles */
+    .section {
+      padding: 80px 20px;
+      max-width: 1200px;
       margin: auto;
     }
 
-    footer {
-      background: #1b3b5f;
-      color: white;
+    .section h2 {
+      text-align: center;
+      font-size: 2.4em;
+      color: #1e3a5f;
+      margin-bottom: 40px;
+    }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: #f8f9fa;
+      border-radius: 15px;
       padding: 30px;
-      margin-top: 40px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(30,58,95,0.1);
+    }
+
+    /* Pricing Section - Coming Soon */
+    .pricing-section {
+      background: linear-gradient(135deg, #f0f7ff 0%, #e6f4f1 100%);
+      text-align: center;
+    }
+
+    .coming-soon {
+      background: white;
+      padding: 60px;
+      border-radius: 20px;
+      max-width: 700px;
+      margin: 50px auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .coming-soon h3 {
+      font-size: 2em;
+      color: #1e3a5f;
+      margin-bottom: 15px;
+    }
+
+    .coming-soon p {
+      color: #666;
+      font-size: 1.1em;
+      margin-bottom: 30px;
+    }
+
+    /* Footer */
+    footer {
+      background: #1e3a5f;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    footer h3 {
+      color: #3ecfb0;
+      margin-bottom: 10px;
     }
 
     footer a {
@@ -99,55 +226,87 @@
       text-decoration: underline;
     }
 
+    footer p {
+      margin: 5px 0;
+    }
   </style>
 </head>
-
 <body>
-
-  <nav>
-    <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#features">Features</a></li>
-      <li><a href="https://wa.me/919438065442?text=Hi%20OpenEar%2C%20I%20want%20to%20know%20more%20about%20your%20pricing%20plans" target="_blank">Pricing 💬</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="A_logo_for_OpenEar.png" alt="OpenEar Logo">
+        OpenEar
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
   </nav>
 
-  <header id="home">
-    <img src="A_logo_for_OpenEar.png" alt="OpenEar Logo">
-    <h1>Welcome to OpenEar — Listen & Support</h1>
-    <a href="https://wa.me/919438065442" target="_blank" class="btn">Chat on WhatsApp</a>
-    <a href="https://forms.gle/yourGoogleFormLink" target="_blank" class="btn" style="background:#007bff;">Book a Session</a>
-  </header>
-
-  <section id="features">
-    <h2>Why People Choose OpenEar</h2>
-    <p>💬 Safe & Private — All conversations are confidential.</p>
-    <p>🤝 Empathetic Listeners — We truly listen, without judgment.</p>
-    <p>📅 Easy Booking — Choose your time, we’ll be there.</p>
-    <p>🌿 Mental Wellness — One conversation at a time.</p>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="logo-container">
+      <img src="A_logo_for_OpenEar.png" alt="OpenEar Logo">
+    </div>
+    <h1>Your Safe Space to Talk</h1>
+    <p class="tagline">Empathetic listeners, anytime you need to be heard.</p>
+    <div class="cta-buttons">
+      <a href="https://wa.me/919438065442" target="_blank" class="btn btn-primary">💬 Chat on WhatsApp</a>
+      <a href="https://forms.gle/yourGoogleFormLink" target="_blank" class="btn btn-secondary">📅 Book a Session</a>
+    </div>
   </section>
 
-  <section id="faq">
+  <!-- Features -->
+  <section class="section" id="features">
+    <h2>Why Choose OpenEar</h2>
+    <div class="features">
+      <div class="feature-card">🛡️ <h3>Confidential</h3><p>Private, safe conversations. No records, no judgment.</p></div>
+      <div class="feature-card">🤝 <h3>Empathetic Listeners</h3><p>Friendly, trained listeners available to hear you.</p></div>
+      <div class="feature-card">⏰ <h3>Flexible</h3><p>Book sessions that fit your schedule and mood.</p></div>
+      <div class="feature-card">🌿 <h3>Mental Wellness</h3><p>Relieve your stress one conversation at a time.</p></div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section pricing-section" id="pricing">
+    <h2>Pricing Plans</h2>
+    <div class="coming-soon">
+      <h3>💰 Coming Soon!</h3>
+      <p>Our pricing plans are being reimagined to serve you better.  
+         Tap below to message us for updates or early access offers.</p>
+      <a href="https://wa.me/919438065442?text=Hi%20OpenEar%2C%20please%20update%20me%20about%20your%20pricing%20plans." class="btn btn-primary" target="_blank">Message Us on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
     <h2>Frequently Asked Questions</h2>
-    <h4>What is OpenEar?</h4>
-    <p>OpenEar connects you with compassionate listeners who provide a safe space to talk and feel heard.</p>
-
-    <h4>Is it private and secure?</h4>
-    <p>Yes, all sessions are strictly private. No calls are recorded or shared.</p>
-
-    <h4>How do I book a session?</h4>
-    <p>Use our WhatsApp link or Google Form to choose your slot — we’ll confirm and send you details.</p>
+    <p><b>What is OpenEar?</b><br>OpenEar connects you with compassionate listeners who provide a safe space to talk and feel heard.</p><br>
+    <p><b>Is it private and secure?</b><br>Yes. All sessions are strictly confidential. No data is stored or shared.</p><br>
+    <p><b>How do I book a session?</b><br>Use our WhatsApp link or Google Form to pick your slot. We'll confirm quickly!</p>
   </section>
 
+  <!-- Footer -->
   <footer id="contact">
-    <h2>Contact Us</h2>
-    <p>📞 <a href="https://wa.me/919438065442" target="_blank">+91 9438065442</a></p>
-    <p>📧 <a href="mailto:openear01@gmail.com">openear01@gmail.com</a></p>
+    <h3>Privacy Policy</h3>
+    <p>We do not record, store, or share your conversations. Data is used only for scheduling. We comply with Indian IT privacy standards.</p>
+    <h3>Terms of Service</h3>
+    <p>OpenEar is a listening platform, not a substitute for therapy or crisis services. In emergencies, please call India’s helpline 1800-599-0019.</p>
+    <p>📧 Email: openear01@gmail.com | 📞 +91 9438065442</p>
     <p>Follow us on <a href="https://instagram.com/openear" target="_blank">Instagram</a></p>
-    <p style="margin-top:15px;">© 2025 OpenEar. All Rights Reserved.</p>
+    <p>© 2025 OpenEar — All Rights Reserved</p>
   </footer>
 
+  <script>
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    mobileMenuBtn.addEventListener('click', () => navLinks.classList.toggle('active'));
+  </script>
 </body>
 </html>
